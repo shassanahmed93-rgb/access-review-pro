@@ -48,7 +48,7 @@ aws sts get-caller-identity
 python -m access_review --aws
 ```
 
-Required IAM read permissions: `iam:ListUsers`, `iam:ListGroupsForUser`, `iam:ListAttachedUserPolicies`, `iam:ListUserPolicies`, and `iam:ListAccessKeys`. The connector does not create, update, or delete identities or permissions.
+Required IAM read permissions: `iam:ListUsers`, `iam:ListGroupsForUser`, `iam:ListAttachedUserPolicies`, `iam:ListUserPolicies`, `iam:ListAttachedGroupPolicies`, and `iam:ListGroupPolicies`. The connector does not create, update, or delete identities or permissions.
 
 ### GitHub organization
 
