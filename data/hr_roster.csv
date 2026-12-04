@@ -1,0 +1,7 @@
+employee_id,name,email,employment_status,department,manager_email,owner_email,expected_admin,employment_end_date
+E001,Avery Stone,avery.stone@example.test,active,Finance,manager.finance@example.test,manager.finance@example.test,false,
+E002,Blake Rivera,blake.rivera@example.test,terminated,Engineering,manager.eng@example.test,manager.eng@example.test,false,2026-11-15
+E003,Casey Morgan,casey.morgan@example.test,active,IT,manager.it@example.test,manager.it@example.test,true,
+E004,Drew Patel,drew.patel@example.test,active,Marketing,manager.marketing@example.test,,false,
+E005,Elliot Chen,elliot.chen@example.test,contractor,Data,manager.data@example.test,manager.data@example.test,false,2026-10-31
+E006,Finley Brooks,finley.brooks@example.test,active,Finance,manager.finance@example.test,manager.finance@example.test,false,
