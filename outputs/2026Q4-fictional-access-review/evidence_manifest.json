@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-12-04T00:00:00+00:00",
+  "review_period": "2026-Q4",
+  "account_count": 15,
+  "exception_count": 7,
+  "files": {
+    "exceptions.csv": "12a77236a09b324ea9dd365ef77e0933fdefaaf65e3e90c2c6ba28a1731d6a43",
+    "exceptions.json": "b8a6a257579a837d3e0b580539c89604846390101baf5239ddec8e67daf9a101",
+    "aws_iam_inventory.csv": "d866a4ddfd09ae9ac0a4296dc29c2e4e965cc19bee263c8ecd7d89ec3f61df98",
+    "aws_iam_signoff.md": "77cab18b9189365c1f8bda3c147a96860286af56b621a77547f029d0870ff6f3",
+    "github_inventory.csv": "3ffdb64d96bf6b739458264aba396d92e0000b762175148971df83a12a2e7adf",
+    "github_signoff.md": "311f48642992dca37135e75d5a1c0a6fe28e81dcb67747c41ebed8b78638625d",
+    "synthetic_directory_inventory.csv": "21b66a48d5282ccaef1869bdbcf71a8beb724246a066ab64e835e0ee872c47f6"
+  }
+}

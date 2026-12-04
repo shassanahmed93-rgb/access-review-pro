@@ -1,0 +1,8 @@
+system,username,email,exception_code,severity,details,recommended_action
+aws_iam,blake.rivera,blake.rivera@example.test,TERMINATED_USER_ACTIVE,high,HR roster marks this identity terminated while the system account is active.,Validate termination and disable access through the approved access-removal process.
+aws_iam,casey.morgan,casey.morgan@example.test,UNAUTHORIZED_ADMIN,high,Account has an admin-equivalent role but HR roster does not authorize admin access.,Obtain documented approval or remove excess privilege.
+aws_iam,drew.patel,drew.patel@example.test,NO_ACCOUNT_OWNER,medium,No accountable owner is recorded for this account.,Assign an accountable business or system owner and retain approval.
+aws_iam,contractor.elliot,elliot.chen@example.test,CONTRACTOR_END_DATE_REVIEW,medium,"Contractor record has an end date (2026-10-31); confirm engagement remains authorized.",Obtain sponsor confirmation or initiate access removal.
+github,casey-morgan,casey.morgan@example.test,UNAUTHORIZED_ADMIN,high,Account has an admin-equivalent role but HR roster does not authorize admin access.,Obtain documented approval or remove excess privilege.
+github,orphan-bot,,NO_ACCOUNT_OWNER,medium,No accountable owner is recorded for this account.,Assign an accountable business or system owner and retain approval.
+github,orphan-bot,,EMAIL_NOT_AVAILABLE,low,Connector did not provide an email address; identity could not be reconciled by email.,Reconcile using an approved immutable identity mapping.
