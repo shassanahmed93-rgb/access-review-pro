@@ -1,0 +1,5 @@
+system,username,email,account_status,access_level,owner_email,source_id,collection_source
+github,avery-stone,avery.stone@example.test,active,member,manager.finance@example.test,GH-U-001,synthetic
+github,casey-morgan,casey.morgan@example.test,active,owner,manager.it@example.test,GH-U-002,synthetic
+github,orphan-bot,,active,member,,GH-U-003,synthetic
+github,finley-brooks,finley.brooks@example.test,active,member,manager.finance@example.test,GH-U-004,synthetic

@@ -1,0 +1,7 @@
+system,username,email,account_status,access_level,owner_email,source_id,collection_source
+synthetic_directory,avery.stone,avery.stone@example.test,active,employee,manager.finance@example.test,E001,synthetic
+synthetic_directory,blake.rivera,blake.rivera@example.test,terminated,employee,manager.eng@example.test,E002,synthetic
+synthetic_directory,casey.morgan,casey.morgan@example.test,active,employee,manager.it@example.test,E003,synthetic
+synthetic_directory,drew.patel,drew.patel@example.test,active,employee,,E004,synthetic
+synthetic_directory,elliot.chen,elliot.chen@example.test,contractor,contractor,manager.data@example.test,E005,synthetic
+synthetic_directory,finley.brooks,finley.brooks@example.test,active,employee,manager.finance@example.test,E006,synthetic

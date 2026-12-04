@@ -1,0 +1,6 @@
+system,username,email,account_status,access_level,owner_email,source_id,collection_source
+aws_iam,avery.stone,avery.stone@example.test,active,standard,manager.finance@example.test,AWS-U-001,synthetic
+aws_iam,blake.rivera,blake.rivera@example.test,active,standard,manager.eng@example.test,AWS-U-002,synthetic
+aws_iam,casey.morgan,casey.morgan@example.test,active,admin,manager.it@example.test,AWS-U-003,synthetic
+aws_iam,drew.patel,drew.patel@example.test,active,standard,,AWS-U-004,synthetic
+aws_iam,contractor.elliot,elliot.chen@example.test,active,standard,manager.data@example.test,AWS-U-005,synthetic
