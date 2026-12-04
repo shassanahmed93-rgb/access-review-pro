@@ -31,7 +31,7 @@ source .venv/bin/activate
 # Windows PowerShell
 # .venv\\Scripts\\Activate.ps1
 
-pip install -r requirements.txt
+pip install -e .
 python -m access_review
 ```
 
@@ -41,7 +41,7 @@ The default run uses only local fictional data and requires no cloud account or 
 
 ### AWS IAM
 
-Install dependencies, then configure AWS credentials using your normal AWS profile or environment. Use a dedicated test account and least-privilege read-only permissions.
+Install the project with `pip install -e .`, then configure AWS credentials using your normal AWS profile or environment. Use a dedicated test account and least-privilege read-only permissions.
 
 ```bash
 aws sts get-caller-identity
