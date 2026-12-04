@@ -1,0 +1,6 @@
+username,email,account_status,access_level,owner_email,source_id
+avery.stone,avery.stone@example.test,active,standard,manager.finance@example.test,AWS-U-001
+blake.rivera,blake.rivera@example.test,active,standard,manager.eng@example.test,AWS-U-002
+casey.morgan,casey.morgan@example.test,active,admin,manager.it@example.test,AWS-U-003
+drew.patel,drew.patel@example.test,active,standard,,AWS-U-004
+contractor.elliot,elliot.chen@example.test,active,standard,manager.data@example.test,AWS-U-005
