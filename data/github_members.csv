@@ -1,0 +1,5 @@
+username,email,account_status,access_level,owner_email,source_id
+avery-stone,avery.stone@example.test,active,member,manager.finance@example.test,GH-U-001
+casey-morgan,casey.morgan@example.test,active,owner,manager.it@example.test,GH-U-002
+orphan-bot,,active,member,,GH-U-003
+finley-brooks,finley.brooks@example.test,active,member,manager.finance@example.test,GH-U-004
